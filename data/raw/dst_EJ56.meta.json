@@ -4,7 +4,7 @@
  "description": "Price index for sales of property by region, category of real property, unit and time",
  "unit": "Index",
  "suppressedDataValue": "0",
- "updated": "2026-10-29T08:00:00",
+ "updated": "2026-11-30T08:00:00",
  "active": true,
  "contacts": [
   {
